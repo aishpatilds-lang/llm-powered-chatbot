@@ -127,11 +127,5 @@ Future improvements:
 - Add persistent memory
 - Add file upload (PDF chatbot)
 
-# 👩‍💻 Author
 
-**Aishwarya Patil**
-
-Aspiring Data Scientist | Machine Learning | Generative AI
-
-GitHub: https://github.com/aishpatilds-lang
 
